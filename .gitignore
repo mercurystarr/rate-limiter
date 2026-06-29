@@ -1,0 +1,10 @@
+/.idea/
+/vendor/
+/rate-limiter
+.env
+*.env
+
+### Mac OS ###
+.DS_Store
+
+PLAN.md
